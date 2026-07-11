@@ -1,0 +1,47 @@
+# Dependencies
+/node_modules/
+/frontend/node_modules/
+
+# Build, compiler, coverage, and deployment output
+/artifacts/
+/build/
+/bundle/
+/cache/
+/coverage/
+/dist/
+/frontend/build/
+/frontend/dist/
+/ignition/deployments/
+/snapshots/
+/typechain-types/
+/types/
+/.gas-snapshot
+
+# Runtime agent state and cryptographic material
+/agents/keys/
+/agents/public-keys.json
+/agents/*-log.json
+/agents/latest-report.json
+/agents/peers.json
+/agents/registry.json
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
